@@ -1,0 +1,6 @@
+# Build context for `docker build -f mayhem/Dockerfile .`: the FULL repo including .git
+# (the grader uses the history); only local build outputs are dropped.
+/fetch
+/tests/shared
+/fetch_fuzz_*
+*.o

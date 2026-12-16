@@ -1,0 +1,10 @@
+project: savantenvs/fetch
+target: fetch_cli
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fetch_cli/testsuite
+
+cmds:
+  - cmd: /mayhem/fetch_fuzz_cli @@
+    timeout: 10

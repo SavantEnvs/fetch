@@ -1,0 +1,10 @@
+project: savantenvs/fetch
+target: fetch_logo
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fetch_logo/testsuite
+
+cmds:
+  - cmd: /mayhem/fetch_fuzz_logo @@
+    timeout: 10

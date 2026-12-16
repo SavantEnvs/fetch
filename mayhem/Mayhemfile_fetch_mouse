@@ -1,0 +1,10 @@
+project: savantenvs/fetch
+target: fetch_mouse
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fetch_mouse/testsuite
+
+cmds:
+  - cmd: /mayhem/fetch_fuzz_mouse @@
+    timeout: 10
